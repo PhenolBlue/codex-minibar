@@ -1,0 +1,9 @@
+*.exe
+*.log
+*.jsonl
+*.sqlite*
+python.path
+layout.txt
+__pycache__/
+styles.png
+minibar.install
